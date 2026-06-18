@@ -56,6 +56,5 @@ The dataset includes:
 * Ability to write professional clinical queries
 * Simulation of validation logic used in EDC systems
 
-## Author
 
-[Your Name]
+Dr.Nasma 
